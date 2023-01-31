@@ -45,4 +45,11 @@ Attempt to build a CPP Sauros package
 sauros dino build /path/to/package
 ```
 
+### install
+
+Attempt to install Sauros package (does not build)
+
+```
+sauros dino install /path/to/package
+```
 
